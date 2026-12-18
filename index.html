@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Meng Lu - Ph.D. researcher at Virginia Tech working on agentic RL, VLM agents, tool-integrated reasoning, multi-agent LLM systems, and efficient inference."
+      content="Meng Lu, Ph.D. student at Virginia Tech and visiting researcher at MIT Han Lab. Research in agentic LLM/VLM systems, efficient multimodal training and inference, physical AI, and embodied AI."
     />
     <title>Meng Lu</title>
     <link rel="stylesheet" href="style.css" />
@@ -33,14 +33,12 @@
             <p>
               I am a Ph.D. student in Computer Science at
               <a href="https://www.vt.edu/" rel="noreferrer">Virginia Tech</a>, advised by
-              <a href="https://xuanwang91.github.io/" rel="noreferrer">Prof. Xuan Wang</a>. My research focuses on
-              agentic RL for large VLM/LLM agents, long-horizon reasoning, tool-integrated reasoning, multi-agent
-              collaboration, and efficient multimodal inference.
+              <a href="https://xuanwang91.github.io/" rel="noreferrer">Prof. Xuan Wang</a>. I am also a visiting researcher at MIT Han Lab.
             </p>
             <p>
-              I build scalable training and evaluation environments where foundation-model agents reason, call tools,
-              receive feedback, and improve through multi-step trajectories. I am currently a research intern at
-              Cisco AI Research working on agentic RL and embodied AI.
+              I study agentic LLM and VLM systems, with a focus on how agents use tools and learn from feedback.
+              My work on physical and embodied AI explores how agents gather visual evidence to reason about space.
+              I also develop methods for efficient multimodal training and inference.
             </p>
             <p class="links">
               <a href="mailto:menglu@vt.edu">Email</a>
@@ -50,11 +48,10 @@
               <a href="https://www.linkedin.com/" rel="noreferrer">LinkedIn</a>
             </p>
             <p class="tags" aria-label="Research tags">
-              <span>Agentic RL</span>
-              <span>VLM Agents</span>
-              <span>Tool Use</span>
-              <span>Multi-Agent LLMs</span>
-              <span>Efficient Inference</span>
+              <span>Agentic LLM/VLM Systems</span>
+              <span>Efficient Multimodal Training and Inference</span>
+              <span>Physical AI</span>
+              <span>Embodied AI</span>
             </p>
           </div>
         </section>
@@ -62,20 +59,20 @@
         <section class="updates" aria-labelledby="updates-title">
           <h2 id="updates-title">Updates</h2>
           <div class="update-grid">
-            <a class="update" href="https://arxiv.org/abs/2511.19773" rel="noreferrer">
-              <time>Feb 2026</time>
-              <strong>VISTA-Gym · CVPR 2026</strong>
-              <span>Scalable agentic RL for tool-integrated VLM reasoning.</span>
+            <a class="update" href="#awards">
+              <time>Dec 2026</time>
+              <strong>Amazon Research Award</strong>
+              <span>Post-training tool-using agents on AWS Trainium.</span>
             </a>
-            <a class="update" href="https://arxiv.org/abs/2601.07107" rel="noreferrer">
-              <time>May 2026</time>
-              <strong>MedVistaGym released</strong>
-              <span>Tool-integrated medical visual reasoning with RL.</span>
+            <a class="update" href="#vico">
+              <time>Dec 2026</time>
+              <strong>NeurIPS 2026</strong>
+              <span>VICO and PERIA explore how visual agents learn and reason.</span>
             </a>
-            <a class="update" href="https://aclanthology.org/2025.findings-acl.718/" rel="noreferrer">
-              <time>Jul 2025</time>
-              <strong>CrossAgentIE accepted</strong>
-              <span>Multi-agent LLM collaboration at ACL Findings 2025.</span>
+            <a class="update" href="#jet-qsparse">
+              <time>Nov 2026</time>
+              <strong>Jet-QSparse</strong>
+              <span>4-bit sparse attention for long-context LLM inference.</span>
             </a>
           </div>
         </section>
@@ -83,6 +80,21 @@
         <section id="news">
           <h2>News</h2>
           <ul class="news-list">
+            <li>
+              <time>Dec 2026</time> —
+              Our project on training tool-using agents on AWS Trainium received an <a href="#awards">Amazon Research Award</a>.
+            </li>
+            <li>
+              <time>Dec 2026</time> —
+              We presented <a href="#vico">VICO</a> and <a href="#peria">PERIA</a> at NeurIPS 2026 in Atlanta.
+            </li>
+            <li>
+              <time>Nov 2026</time> —
+              We released <a href="#jet-qsparse">Jet-QSparse</a>, a training-free method for 4-bit sparse attention.
+            </li>
+            <li>
+              <time>May 2026</time> — I joined MIT Han Lab as a visiting researcher.
+            </li>
             <li>
               <time>May 2026</time> —
               <a href="https://arxiv.org/abs/2601.07107" rel="noreferrer">MedVistaGym</a> released as a scalable
@@ -127,6 +139,47 @@
             <span>Multimodal</span>
             <span>Efficiency</span>
           </div>
+
+          <article class="paper text-only" id="vico">
+            <div>
+              <p class="paper-kicker">VICO</p>
+              <h3>VICO: Visual Environments Co-Evolving for Vision-Language Model Reasoning</h3>
+              <p class="authors"><strong>Meng Lu</strong>, Ligeng Zhu, Olivia Xiao, Yuchen Zhuang, Zihan Wang, Kuncheng Wu, Bangya Liu, Yu Wang, Charles Fleming, Wenqi Shi, Xuan Wang</p>
+              <p class="venue">NeurIPS 2026</p>
+              <p class="paper-links">
+                <a href="https://arxiv.org/abs/2610.10782" rel="noreferrer">Paper</a>
+                <a href="https://github.com/Lucanyc/VICO" rel="noreferrer">Code</a>
+              </p>
+              <p>A rewriter adjusts the difficulty of visual tasks as a solver learns to answer them. The two models train together without new human annotations.</p>
+            </div>
+          </article>
+
+          <article class="paper text-only" id="peria">
+            <div>
+              <p class="paper-kicker">PERIA</p>
+              <h3>Perceive, Interact, Reason: Building Tool-Augmented Visual Agents for Spatial Reasoning</h3>
+              <p class="authors">Changye Li, <strong>Meng Lu</strong>, Yi Wu, Ligeng Zhu</p>
+              <p class="venue">NeurIPS 2026</p>
+              <p class="paper-links">
+                <a href="https://arxiv.org/abs/2606.12830" rel="noreferrer">Paper</a>
+                <a href="https://github.com/antoinegg1/PEDIA" rel="noreferrer">Code</a>
+              </p>
+              <p>PERIA learns when to use visual tools to trace routes, inspect image regions, and verify spatial relationships.</p>
+            </div>
+          </article>
+
+          <article class="paper text-only" id="jet-qsparse">
+            <div>
+              <p class="paper-kicker">Jet-QSparse</p>
+              <h3>Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention</h3>
+              <p class="authors">Haozhan Tang, Hao Kang, <strong>Meng Lu</strong>, Yecheng Wu, Zerui Wang, Seokho Han, Haocheng Xi, Shuo Yang, Song Han, Han Cai</p>
+              <p class="venue">arXiv preprint · 2026</p>
+              <p class="paper-links">
+                <a href="https://arxiv.org/abs/2611.01022" rel="noreferrer">Paper</a>
+              </p>
+              <p>Jet-QSparse combines NVFP4 quantization with sparse attention to reduce the cost of long-context inference for LLM agents.</p>
+            </div>
+          </article>
 
           <article class="paper">
             <img src="assets/vista-gym.png" alt="VISTA-Gym thumbnail" />
@@ -241,18 +294,6 @@
             </div>
           </article>
 
-          <article class="paper text-only">
-            <div>
-              <p class="paper-kicker">Co-evolution</p>
-              <h3>VICO: Visual Environments Co-Evolving for Vision-Language Model Reasoning</h3>
-              <p class="authors"><strong>Meng Lu</strong>, Ligeng Zhu, Xuan Wang</p>
-              <p class="venue">NeurIPS 2026 Submission</p>
-              <p>
-                Explores model-environment co-evolution for improving visual-language model reasoning under adaptive
-                task and environment distributions.
-              </p>
-            </div>
-          </article>
         </section>
 
         <section id="talks">
@@ -267,6 +308,7 @@
         <section id="awards">
           <h2>Awards</h2>
           <ul class="compact-list">
+            <li><strong>Amazon Research Award</strong>, 2026 — <em>Trainium-Native Post-Training for Tool-Integrated Agentic Reasoning Alignment</em></li>
             <li>Sanghani Center Student Spotlight, Sanghani Center for AI and Data Analytics, Virginia Tech, 2024</li>
             <li>ICML 2024 AI4Science Workshop Spotlight Paper, acceptance rate 13%, 2024</li>
           </ul>
@@ -275,7 +317,8 @@
         <section id="service">
           <h2>Professional Experience</h2>
           <ul class="compact-list">
-            <li><strong>Cisco AI Research</strong> — Research Intern, Agentic RL & Embodied AI, Oct 2025 - Present</li>
+            <li><strong>MIT Han Lab</strong> — Visiting Researcher, May 2026 – Present</li>
+            <li><strong>Cisco AI Research</strong> — Research Intern, Agentic RL &amp; Embodied AI, Oct 2025 – Aug 2026</li>
             <li><strong>Virginia Tech</strong> — Graduate Research Assistant, Sanghani Center for AI and Data Analytics, Aug 2023 - Present</li>
           </ul>
         </section>
@@ -283,7 +326,6 @@
         <section id="misc">
           <h2>Misc</h2>
           <ul class="compact-list">
-            <li>Research interests: agentic RL, tool-integrated reasoning, long-horizon agents, efficient VLM inference, and multi-agent LLM systems.</li>
             <li>Systems stack: Python, PyTorch, Ray, Gymnasium, vLLM, DeepSpeed, Hugging Face, Docker, AWS, FastAPI, and distributed multi-GPU training/inference.</li>
             <li>Feel free to reach out if you are interested in foundation-model agents, tool-use environments, or efficient multimodal reasoning.</li>
           </ul>
@@ -291,7 +333,7 @@
       </main>
 
       <footer>
-        © 2026 Meng Lu · Last updated May 2026
+        © 2026 Meng Lu · Last updated Dec 2026
       </footer>
     </div>
   </body>
